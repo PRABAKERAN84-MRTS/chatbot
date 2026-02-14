@@ -1,2 +1,4 @@
-streamlit
-openai
+gradio==4.44.1
+pandas==2.2.2
+matplotlib==3.9.0
+passlib[bcrypt]==1.7.4
